@@ -1,5 +1,20 @@
 # Engineering Portfolio
 
+> **Reliable systems. Practical AI. Architecture that can be explained and tested.**
+>
+> Applied AI · Distributed systems · Data platforms · Engineering practice
+
+An evolving collection of independent engineering work and technical writing.
+
+## System at a glance
+
+```mermaid
+flowchart LR
+ A["Engineering question"] --> B["Reference implementation"]
+ B --> C["Verification"]
+ C --> D["Architecture write-up"]
+```
+
 Independent engineering projects and technical notes by Himanshu Adhwaryu, focused on building reliable, practical enterprise systems.
 
 ## Engineering focus
