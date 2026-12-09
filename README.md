@@ -1,2 +1,27 @@
-# engineering-portfolio
-Public engineering portfolio
+# Engineering Portfolio
+
+Independent engineering projects and technical notes by Himanshu Adhwaryu, focused on building reliable, practical enterprise systems.
+
+## Engineering focus
+
+| Area | Topics |
+| --- | --- |
+| Applied AI | Structured outputs, tool calling, retrieval, evaluations, and human oversight |
+| Distributed systems | Durable execution, idempotency, retries, failure recovery, and observability |
+| Data platforms | Event-driven architecture, streaming, integration patterns, and cloud design |
+| Developer productivity | Agent-assisted engineering, repeatable workflows, and quality gates |
+
+## Project index
+
+This portfolio is being curated. Public projects and technical write-ups will be linked here as they are released.
+
+Each published project should include a problem statement, architecture, reproducible setup, testing and verification instructions, and documented limitations.
+
+## Publication principles
+
+- Independent reference implementations and synthetic or appropriately licensed data.
+- Clear separation between demonstrated behavior and proposed production improvements.
+- No employer or customer confidential material, credentials, or private interview notes.
+- Reproducible examples with explicit security and operational boundaries.
+
+Explore my public repositories on [GitHub](https://github.com/hadhwaryu).
