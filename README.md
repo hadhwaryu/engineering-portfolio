@@ -11,6 +11,10 @@ Independent engineering projects and technical notes by Himanshu Adhwaryu, focus
 | Data platforms | Event-driven architecture, streaming, integration patterns, and cloud design |
 | Developer productivity | Agent-assisted engineering, repeatable workflows, and quality gates |
 
+## About me
+
+I work at the intersection of enterprise architecture, distributed data systems and applied AI. My focus is translating complex technical requirements into reliable, explainable systems, with clear operational boundaries and practical demonstrations.
+
 ## Project index
 
 This portfolio is being curated. Public projects and technical write-ups will be linked here as they are released.
