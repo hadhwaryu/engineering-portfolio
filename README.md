@@ -8,29 +8,29 @@
 
 ## Project index
 
-| Project | What you can explore |
-| --- | --- |
-| [StreamOps AI](https://github.com/hadhwaryu/streamops-ai) | Reproduce a Kafka consumer slowdown and recovery. Follow the [demo](https://github.com/hadhwaryu/streamops-ai/blob/main/docs/demo.md), trace the [architecture](https://github.com/hadhwaryu/streamops-ai#architecture), and inspect the [measured results](https://github.com/hadhwaryu/streamops-ai#measured-results). |
+### Applied AI and distributed systems
 
-The StreamOps AI demo uses a fictional Kafka workload.
+| Project | What you can explore | Start here |
+| --- | --- | --- |
+| [StreamOps AI](https://github.com/hadhwaryu/streamops-ai) | Reproduce a Kafka consumer slowdown and recovery with a fictional workload. Inspect how evidence freshness shapes incident detection and AI investigation through MCP. | [Demo](https://github.com/hadhwaryu/streamops-ai/blob/main/docs/demo.md) · [Architecture](https://github.com/hadhwaryu/streamops-ai#architecture) · [Measured results](https://github.com/hadhwaryu/streamops-ai#measured-results) |
+| [ClaimIQ](https://github.com/hadhwaryu/claimiq) | Follow a fictional auto claim from first notice of loss to an adjuster decision. Explore deterministic coverage rules and durable Temporal execution. | [Try a claim](https://github.com/hadhwaryu/claimiq#try-a-claim) · [Architecture](https://github.com/hadhwaryu/claimiq#architecture) |
 
-Each published project should include a problem statement, architecture, reproducible setup, testing and verification instructions, and documented limitations.
+### Developer tooling
 
-## System at a glance
+| Project | What you can explore | Start here |
+| --- | --- | --- |
+| [Heman Skills](https://github.com/hadhwaryu/heman-skills) | Reusable agent skills for planning, testing, review, and shipping software changes. | [Skill catalog](https://github.com/hadhwaryu/heman-skills#catalog) · [Engineering workflow](https://github.com/hadhwaryu/heman-skills#engineering-workflow) |
 
-```mermaid
-flowchart LR
- A["Engineering question"] --> B["Reference implementation"]
- B --> C["Verification"]
- C --> D["Architecture write-up"]
+### Market research and paper trading
 
-    classDef input fill:#dbeafe,stroke:#2563eb,color:#172554
-    class A input
-    classDef process fill:#ccfbf1,stroke:#0f766e,color:#134e4a
-    class B,C process
-    classDef result fill:#f3e8ff,stroke:#7e22ce,color:#3b0764
-    class D result
-```
+| Project | What you can explore | Start here |
+| --- | --- | --- |
+| [Trade Researcher](https://github.com/hadhwaryu/trade-researcher) | Follow how a local research desk combines filings, market data, and social evidence. LangGraph agents propose scenarios and deterministic code scores them. | [How a run works](https://github.com/hadhwaryu/trade-researcher#how-a-run-works) · [Quick start](https://github.com/hadhwaryu/trade-researcher#quick-start) |
+| [Heman Auto Trade](https://github.com/hadhwaryu/heman-auto-trade) | Trace an auditable workflow from market close to a human-approved Alpaca paper order, with Telegram as the approval interface. | [Safety and deployment boundary](https://github.com/hadhwaryu/heman-auto-trade#safety-and-deployment-boundary) |
+
+### Public fork
+
+- [Grammatic](https://github.com/hadhwaryu/grammatic) is a fork of [Textwarden](https://github.com/PhilipSchmid/textwarden), an on-device grammar and style checker for macOS.
 
 ## Engineering focus
 
@@ -52,4 +52,4 @@ I work at the intersection of enterprise architecture, distributed data systems 
 - No employer or customer confidential material, credentials, or private interview notes.
 - Reproducible examples with explicit security and operational boundaries.
 
-Explore my public repositories on [GitHub](https://github.com/hadhwaryu).
+Browse [all public repositories](https://github.com/hadhwaryu?tab=repositories&type=public).
