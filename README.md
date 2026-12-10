@@ -1,5 +1,7 @@
 # Engineering Portfolio
 
+![Project banner](docs/portfolio-banner.svg)
+
 > **Reliable systems. Practical AI. Architecture that can be explained and tested.**
 >
 > Applied AI · Distributed systems · Data platforms · Engineering practice
