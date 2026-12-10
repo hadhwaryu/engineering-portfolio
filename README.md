@@ -12,6 +12,8 @@
 | --- | --- |
 | [StreamOps AI](https://github.com/hadhwaryu/streamops-ai) | Reproduce a Kafka consumer slowdown and recovery. Follow the [demo](https://github.com/hadhwaryu/streamops-ai/blob/main/docs/demo.md), trace the [architecture](https://github.com/hadhwaryu/streamops-ai#architecture), and inspect the [measured results](https://github.com/hadhwaryu/streamops-ai#measured-results). |
 
+The StreamOps AI demo uses a fictional Kafka workload.
+
 Each published project should include a problem statement, architecture, reproducible setup, testing and verification instructions, and documented limitations.
 
 ## System at a glance
