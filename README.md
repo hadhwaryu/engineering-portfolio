@@ -2,11 +2,17 @@
 
 ![Project banner](docs/portfolio-banner.svg)
 
-> **Reliable systems. Practical AI. Architecture that can be explained and tested.**
->
-> Applied AI · Distributed systems · Data platforms · Engineering practice
+**Independent engineering projects and technical writing by Himanshu Adhwaryu on applied AI, distributed systems, and data platforms.**
 
-An evolving collection of independent engineering work and technical writing.
+[Project index](#project-index) · [Engineering focus](#engineering-focus) · [Publication principles](#publication-principles) · [![Secret history scan](https://github.com/hadhwaryu/engineering-portfolio/actions/workflows/secret-scan.yml/badge.svg)](https://github.com/hadhwaryu/engineering-portfolio/actions/workflows/secret-scan.yml)
+
+## Project index
+
+| Project | What you can explore |
+| --- | --- |
+| [StreamOps AI](https://github.com/hadhwaryu/streamops-ai) | Reproduce a Kafka consumer slowdown and recovery. Follow the [demo](https://github.com/hadhwaryu/streamops-ai/blob/main/docs/demo.md), trace the [architecture](https://github.com/hadhwaryu/streamops-ai#architecture), and inspect the [measured results](https://github.com/hadhwaryu/streamops-ai#measured-results). |
+
+Each published project should include a problem statement, architecture, reproducible setup, testing and verification instructions, and documented limitations.
 
 ## System at a glance
 
@@ -15,9 +21,14 @@ flowchart LR
  A["Engineering question"] --> B["Reference implementation"]
  B --> C["Verification"]
  C --> D["Architecture write-up"]
-```
 
-Independent engineering projects and technical notes by Himanshu Adhwaryu, focused on building reliable, practical enterprise systems.
+    classDef input fill:#dbeafe,stroke:#2563eb,color:#172554
+    class A input
+    classDef process fill:#ccfbf1,stroke:#0f766e,color:#134e4a
+    class B,C process
+    classDef result fill:#f3e8ff,stroke:#7e22ce,color:#3b0764
+    class D result
+```
 
 ## Engineering focus
 
@@ -31,12 +42,6 @@ Independent engineering projects and technical notes by Himanshu Adhwaryu, focus
 ## About me
 
 I work at the intersection of enterprise architecture, distributed data systems and applied AI. My focus is translating complex technical requirements into reliable, explainable systems, with clear operational boundaries and practical demonstrations.
-
-## Project index
-
-This portfolio is being curated. Public projects and technical write-ups will be linked here as they are released.
-
-Each published project should include a problem statement, architecture, reproducible setup, testing and verification instructions, and documented limitations.
 
 ## Publication principles
 
