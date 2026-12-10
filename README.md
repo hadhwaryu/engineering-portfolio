@@ -34,7 +34,11 @@ I work at the intersection of enterprise architecture, distributed data systems 
 
 ## Project index
 
-This portfolio is being curated. Public projects and technical write-ups will be linked here as they are released.
+| Project | Engineering focus | Start here |
+| --- | --- | --- |
+| [StreamOps AI](https://github.com/hadhwaryu/streamops-ai) | Kafka consumer lag, evidence freshness, deterministic incident detection, AI investigation over MCP | [README and local demo](https://github.com/hadhwaryu/streamops-ai#run-locally) |
+
+Additional projects will be listed here only after their publication review. StreamOps AI is an independent reference application using a fictional workload, not production customer data.
 
 Each published project should include a problem statement, architecture, reproducible setup, testing and verification instructions, and documented limitations.
 
