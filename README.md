@@ -1,5 +1,22 @@
 # Engineering Portfolio
 
+![Project banner](docs/portfolio-banner.svg)
+
+> **Reliable systems. Practical AI. Architecture that can be explained and tested.**
+>
+> Applied AI · Distributed systems · Data platforms · Engineering practice
+
+An evolving collection of independent engineering work and technical writing.
+
+## System at a glance
+
+```mermaid
+flowchart LR
+ A["Engineering question"] --> B["Reference implementation"]
+ B --> C["Verification"]
+ C --> D["Architecture write-up"]
+```
+
 Independent engineering projects and technical notes by Himanshu Adhwaryu, focused on building reliable, practical enterprise systems.
 
 ## Engineering focus
@@ -10,6 +27,10 @@ Independent engineering projects and technical notes by Himanshu Adhwaryu, focus
 | Distributed systems | Durable execution, idempotency, retries, failure recovery, and observability |
 | Data platforms | Event-driven architecture, streaming, integration patterns, and cloud design |
 | Developer productivity | Agent-assisted engineering, repeatable workflows, and quality gates |
+
+## About me
+
+I work at the intersection of enterprise architecture, distributed data systems and applied AI. My focus is translating complex technical requirements into reliable, explainable systems, with clear operational boundaries and practical demonstrations.
 
 ## Project index
 
