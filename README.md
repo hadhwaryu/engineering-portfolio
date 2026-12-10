@@ -21,16 +21,9 @@
 | --- | --- | --- |
 | [Heman Skills](https://github.com/hadhwaryu/heman-skills) | Reusable agent skills for planning, testing, review, and shipping software changes. | [Skill catalog](https://github.com/hadhwaryu/heman-skills#catalog) · [Engineering workflow](https://github.com/hadhwaryu/heman-skills#engineering-workflow) |
 
-### Market research and paper trading
+| [Codex Usage for macOS](https://github.com/hadhwaryu/codex-usage-mac) | Native menu bar app and desktop widget for quota windows, reset times and local usage snapshots. | [Build and run](https://github.com/hadhwaryu/codex-usage-mac#build-and-run) |
 
-| Project | What you can explore | Start here |
-| --- | --- | --- |
-| [Trade Researcher](https://github.com/hadhwaryu/trade-researcher) | Follow how a local research desk combines filings, market data, and social evidence. LangGraph agents propose scenarios and deterministic code scores them. | [How a run works](https://github.com/hadhwaryu/trade-researcher#how-a-run-works) · [Quick start](https://github.com/hadhwaryu/trade-researcher#quick-start) |
-| [Heman Auto Trade](https://github.com/hadhwaryu/heman-auto-trade) | Trace an auditable workflow from market close to a human-approved Alpaca paper order, with Telegram as the approval interface. | [Safety and deployment boundary](https://github.com/hadhwaryu/heman-auto-trade#safety-and-deployment-boundary) |
-
-### Public fork
-
-- [Grammatic](https://github.com/hadhwaryu/grammatic) is a fork of [Textwarden](https://github.com/PhilipSchmid/textwarden), an on-device grammar and style checker for macOS.
+The featured index focuses on independently verifiable projects with reproducible demonstrations or builds. Additional public repositories are available through the profile.
 
 ## Engineering focus
 
