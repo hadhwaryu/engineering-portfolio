@@ -4,7 +4,7 @@
 
 **Independent engineering projects and technical writing by Himanshu Adhwaryu on applied AI, distributed systems, and data platforms.**
 
-[Project index](#project-index) · [Engineering focus](#engineering-focus) · [Publication principles](#publication-principles) · [![Secret history scan](https://github.com/hadhwaryu/engineering-portfolio/actions/workflows/secret-scan.yml/badge.svg)](https://github.com/hadhwaryu/engineering-portfolio/actions/workflows/secret-scan.yml)
+[Project index](#project-index) · [Engineering focus](#engineering-focus) · [About me](#about-me) · [Publication principles](#publication-principles) · [![Secret history scan](https://github.com/hadhwaryu/engineering-portfolio/actions/workflows/secret-scan.yml/badge.svg)](https://github.com/hadhwaryu/engineering-portfolio/actions/workflows/secret-scan.yml)
 
 ## Project index
 
