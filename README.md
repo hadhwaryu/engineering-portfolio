@@ -20,7 +20,6 @@
 | Project | What you can explore | Start here |
 | --- | --- | --- |
 | [Heman Skills](https://github.com/hadhwaryu/heman-skills) | Reusable agent skills for planning, testing, review, and shipping software changes. | [Skill catalog](https://github.com/hadhwaryu/heman-skills#catalog) · [Engineering workflow](https://github.com/hadhwaryu/heman-skills#engineering-workflow) |
-
 | [Codex Usage for macOS](https://github.com/hadhwaryu/codex-usage-mac) | Native menu bar app and desktop widget for quota windows, reset times and local usage snapshots. | [Build and run](https://github.com/hadhwaryu/codex-usage-mac#build-and-run) |
 
 The featured index focuses on independently verifiable projects with reproducible demonstrations or builds. Additional public repositories are available through the profile.
