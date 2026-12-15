@@ -1,12 +1,14 @@
 # Engineering Portfolio
 
-![Project banner](docs/portfolio-banner.svg)
+![Engineering Portfolio by Himanshu Adhwaryu](docs/portfolio-banner.svg)
 
 **Independent engineering projects and technical writing by Himanshu Adhwaryu on applied AI, distributed systems, and data platforms.**
 
 [Project index](#project-index) · [Developer tooling](#developer-tooling) · [Engineering focus](#engineering-focus) · [About me](#about-me) · [Publication principles](#publication-principles) · [![Secret history scan](https://github.com/hadhwaryu/engineering-portfolio/actions/workflows/secret-scan.yml/badge.svg)](https://github.com/hadhwaryu/engineering-portfolio/actions/workflows/secret-scan.yml)
 
 ## Project index
+
+Start with the [StreamOps demo](https://github.com/hadhwaryu/streamops-ai/blob/main/docs/demo.md) to see how a backlog develops and clears. For a human review example, [open claim C001](https://github.com/hadhwaryu/claimiq#try-a-claim) and trace the estimate back to its evidence.
 
 ### Applied AI and distributed systems
 
@@ -19,10 +21,8 @@
 
 | Project | What you can explore | Start here |
 | --- | --- | --- |
-| [Heman Skills](https://github.com/hadhwaryu/heman-skills) | Reusable agent skills for planning, testing, review, and shipping software changes. | [Skill catalog](https://github.com/hadhwaryu/heman-skills#catalog) · [Engineering workflow](https://github.com/hadhwaryu/heman-skills#engineering-workflow) |
-| [Codex Usage for macOS](https://github.com/hadhwaryu/codex-usage-mac) | Native menu bar app and desktop widget for quota windows, reset times and local usage snapshots. | [Build and run](https://github.com/hadhwaryu/codex-usage-mac#build-and-run) |
-
-The featured index focuses on independently verifiable projects with reproducible demonstrations or builds. Additional public repositories are available through the profile.
+| [Heman Skills](https://github.com/hadhwaryu/heman-skills) | Reusable agent skills for planning, testing, review, and shipping software changes. | [Skill catalog](https://github.com/hadhwaryu/heman-skills#catalog) · [Heman Dev walkthrough](https://github.com/hadhwaryu/heman-skills/blob/main/skills/heman-dev/README.md) |
+| [AI Model Meter for macOS](https://github.com/hadhwaryu/ai-model-meter) | Check remaining usage in the menu bar and compare providers in the desktop widget. | [Install](https://github.com/hadhwaryu/ai-model-meter#install) · [Read the widget](https://github.com/hadhwaryu/ai-model-meter#read-the-widget) |
 
 ## Engineering focus
 
